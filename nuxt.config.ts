@@ -12,5 +12,14 @@ export default defineNuxtConfig({
   },
   app: {
     baseURL: '',
+    head: {
+      script: [
+        {
+          src: 'https://umami.schafer.cloud/script.js',
+          defer: true,
+          'data-website-id': '5bcf96a2-9f11-48d2-b4f9-1b9d95e91ccb',
+        },
+      ],
+    },
   },
 })

@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2025-12-16T15:27:10.794Z",
+  "scannedAt": "2025-12-27T10:39:21.000Z",
   "domains": [
     {
       "domain": "pff26.ch",
@@ -8,7 +8,7 @@
         "present": true,
         "url": "https://pff26.ch"
       },
-      "checkedAt": "2025-12-16T15:26:37.172Z"
+      "checkedAt": "2025-12-27T10:38:50.599Z"
     },
     {
       "domain": "pff27.ch",
@@ -17,7 +17,7 @@
         "present": true,
         "url": "https://pff27.ch"
       },
-      "checkedAt": "2025-12-16T15:26:45.622Z"
+      "checkedAt": "2025-12-27T10:38:54.654Z"
     },
     {
       "domain": "pff28.ch",
@@ -25,7 +25,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:26:51.333Z"
+      "checkedAt": "2025-12-27T10:38:59.271Z"
     },
     {
       "domain": "pff29.ch",
@@ -33,7 +33,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:26:51.600Z"
+      "checkedAt": "2025-12-27T10:38:59.610Z"
     },
     {
       "domain": "pff30.ch",
@@ -41,7 +41,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:00.902Z"
+      "checkedAt": "2025-12-27T10:39:08.201Z"
     },
     {
       "domain": "pff31.ch",
@@ -49,7 +49,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:03.659Z"
+      "checkedAt": "2025-12-27T10:39:11.106Z"
     },
     {
       "domain": "pff32.ch",
@@ -57,7 +57,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:09.878Z"
+      "checkedAt": "2025-12-27T10:39:19.773Z"
     },
     {
       "domain": "pff33.ch",
@@ -65,7 +65,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:10.093Z"
+      "checkedAt": "2025-12-27T10:39:20.087Z"
     },
     {
       "domain": "pff34.ch",
@@ -73,7 +73,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:10.323Z"
+      "checkedAt": "2025-12-27T10:39:20.396Z"
     },
     {
       "domain": "pff35.ch",
@@ -81,7 +81,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-16T15:27:10.571Z"
+      "checkedAt": "2025-12-27T10:39:20.703Z"
     }
   ]
 }
