@@ -71,7 +71,7 @@ async function checkWebsite(domain) {
 
 
     const response = await client.responses.create({
-        model: "gpt-5-nano",
+        model: "gpt-5.4-nano",
         input: "only answer with Yes or No. Does the following HTML content indicate that the website is from a hosting company and not for the PFF (a scout organized festival) Popular Hosting Companies include: Hostpoint, Hoststar and many more? " + html,
     });
     const answer = response.output_text;

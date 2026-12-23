@@ -1,15 +1,6 @@
 {
-  "scannedAt": "2025-12-27T10:39:21.000Z",
+  "scannedAt": "2026-12-23T13:04:08.301Z",
   "domains": [
-    {
-      "domain": "pff26.ch",
-      "registered": true,
-      "website": {
-        "present": true,
-        "url": "https://pff26.ch"
-      },
-      "checkedAt": "2025-12-27T10:38:50.599Z"
-    },
     {
       "domain": "pff27.ch",
       "registered": true,
@@ -17,23 +8,23 @@
         "present": true,
         "url": "https://pff27.ch"
       },
-      "checkedAt": "2025-12-27T10:38:54.654Z"
+      "checkedAt": "2026-12-23T13:03:56.762Z"
     },
     {
       "domain": "pff28.ch",
-      "registered": false,
-      "website": {
-        "present": false
-      },
-      "checkedAt": "2025-12-27T10:38:59.271Z"
-    },
-    {
-      "domain": "pff29.ch",
       "registered": true,
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:38:59.610Z"
+      "checkedAt": "2026-12-23T13:03:58.986Z"
+    },
+    {
+      "domain": "pff29.ch",
+      "registered": false,
+      "website": {
+        "present": false
+      },
+      "checkedAt": "2026-12-23T13:04:02.235Z"
     },
     {
       "domain": "pff30.ch",
@@ -41,7 +32,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:39:08.201Z"
+      "checkedAt": "2026-12-23T13:04:02.542Z"
     },
     {
       "domain": "pff31.ch",
@@ -49,15 +40,16 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:39:11.106Z"
+      "checkedAt": "2026-12-23T13:04:03.747Z"
     },
     {
       "domain": "pff32.ch",
-      "registered": false,
+      "registered": true,
       "website": {
-        "present": false
+        "present": true,
+        "url": "https://pff32.ch"
       },
-      "checkedAt": "2025-12-27T10:39:19.773Z"
+      "checkedAt": "2026-12-23T13:04:05.668Z"
     },
     {
       "domain": "pff33.ch",
@@ -65,7 +57,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:39:20.087Z"
+      "checkedAt": "2026-12-23T13:04:07.166Z"
     },
     {
       "domain": "pff34.ch",
@@ -73,7 +65,7 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:39:20.396Z"
+      "checkedAt": "2026-12-23T13:04:07.401Z"
     },
     {
       "domain": "pff35.ch",
@@ -81,7 +73,15 @@
       "website": {
         "present": false
       },
-      "checkedAt": "2025-12-27T10:39:20.703Z"
+      "checkedAt": "2026-12-23T13:04:07.750Z"
+    },
+    {
+      "domain": "pff36.ch",
+      "registered": false,
+      "website": {
+        "present": false
+      },
+      "checkedAt": "2026-12-23T13:04:07.996Z"
     }
   ]
 }

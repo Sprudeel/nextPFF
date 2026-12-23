@@ -1,66 +1,6 @@
 {
   "events": [
     {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff26.ch",
-      "status": "website",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff27.ch",
-      "status": "website",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff28.ch",
-      "status": "available",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff29.ch",
-      "status": "registered",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff30.ch",
-      "status": "registered",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff31.ch",
-      "status": "registered",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff32.ch",
-      "status": "available",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff33.ch",
-      "status": "available",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff34.ch",
-      "status": "available",
-      "previousStatus": null
-    },
-    {
-      "date": "2025-12-16T15:23:17.462Z",
-      "domain": "pff35.ch",
-      "status": "available",
-      "previousStatus": null
-    },
-    {
       "date": "2025-12-26T03:31:34.124Z",
       "domain": "pff26.ch",
       "status": "available",
