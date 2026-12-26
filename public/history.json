@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "date": "2025-12-26T03:31:34.124Z",
-      "domain": "pff26.ch",
-      "status": "available",
-      "previousStatus": "website"
-    },
-    {
-      "date": "2025-12-26T03:31:34.124Z",
-      "domain": "pff27.ch",
-      "status": "available",
-      "previousStatus": "website"
-    },
-    {
-      "date": "2025-12-26T03:31:34.124Z",
-      "domain": "pff29.ch",
-      "status": "available",
-      "previousStatus": "registered"
-    },
-    {
-      "date": "2025-12-26T03:31:34.124Z",
-      "domain": "pff30.ch",
-      "status": "available",
-      "previousStatus": "registered"
-    },
-    {
-      "date": "2025-12-26T03:31:34.124Z",
-      "domain": "pff31.ch",
-      "status": "available",
-      "previousStatus": "registered"
-    },
-    {
       "date": "2025-12-27T03:31:17.285Z",
       "domain": "pff26.ch",
       "status": "registered",
@@ -497,6 +467,12 @@
       "domain": "pff27.ch",
       "status": "registered",
       "previousStatus": "website"
+    },
+    {
+      "date": "2026-12-26T09:19:44.766Z",
+      "domain": "pff27.ch",
+      "status": "website",
+      "previousStatus": "registered"
     }
   ],
   "lastState": {
@@ -504,7 +480,7 @@
       "status": "website"
     },
     "pff27.ch": {
-      "status": "registered"
+      "status": "website"
     },
     "pff28.ch": {
       "status": "registered"
