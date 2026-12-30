@@ -1,12 +1,6 @@
 {
   "events": [
     {
-      "date": "2025-12-30T03:33:02.144Z",
-      "domain": "pff26.ch",
-      "status": "registered",
-      "previousStatus": "website"
-    },
-    {
       "date": "2025-12-31T03:32:50.551Z",
       "domain": "pff26.ch",
       "status": "website",
@@ -449,6 +443,12 @@
       "domain": "pff27.ch",
       "status": "website",
       "previousStatus": "registered"
+    },
+    {
+      "date": "2026-12-30T10:12:05.232Z",
+      "domain": "pff27.ch",
+      "status": "registered",
+      "previousStatus": "website"
     }
   ],
   "lastState": {
@@ -456,7 +456,7 @@
       "status": "website"
     },
     "pff27.ch": {
-      "status": "website"
+      "status": "registered"
     },
     "pff28.ch": {
       "status": "registered"
